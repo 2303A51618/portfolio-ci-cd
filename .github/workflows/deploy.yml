@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+# Give the workflow write permission to repository contents so the GITHUB_TOKEN can push to gh-pages
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -36,3 +40,4 @@ jobs:
         with:
           branch: gh-pages
           folder: .
+          github_token: ${{ secrets.GITHUB_TOKEN }}
