@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-ci-cd",
+  "version": "1.0.0",
+  "description": "Portfolio CI/CD demo project - adds tests config for GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.6.4"
+  }
+}
